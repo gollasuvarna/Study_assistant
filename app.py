@@ -36,5 +36,5 @@ def study_assistant(user_prompt,persona):
 )
 demo.launch(
     server_name="0.0.0.0",
-    sever_port=int(os.environ.get("PORT", 8080)
+    sever_port=int(os.environ.get("PORT", 7080)
     )
